@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>    
+    <head>
+        <meta charset="utf-8">
+        <title>Witaj, React+JSX</title>
+    </head>
+    <body>
+        <div id="app"></div>
+        <script src="react/react.js"></script>
+        <script src="react/react-dom.js" ></script>
+        <script src="react/babel.js" ></script>
+        <script type="text/babel">
+            ReactDOM.render(
+                <h1 id="my-heading">
+                    <span>
+                        Witaj, świecie <em>JSX</em>!
+                    </span>
+
+                </h1>,
+                document.getElementById('app')
+            );
+        </script>
+    </body>
+</html>
