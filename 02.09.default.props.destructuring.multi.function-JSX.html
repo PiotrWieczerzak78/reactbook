@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>    
+    <head>
+        <meta charset="utf-8">
+        <title>piąta funkcja z JSX</title>
+    </head>
+    <body>
+        <div id="app"></div>
+        <script src="react/react.js"></script>
+        <script src="react/react-dom.js" ></script>
+        <script src="react/babel.js" ></script>
+        <script type="text/babel">
+            const MyComponent = function ({name,job}) {
+                return (
+                    <span>Mam na imię <em>{name}</em>, pracuję jako <em>{job}</em></span>
+                );
+            };
+            MyComponent.defaultProps = {
+                    job: 'programista',
+                }
+            ReactDOM.render(
+                <MyComponent name="Piotr" />,
+                document.getElementById('app')  
+            );
+        </script>
+    </body>
+</html>
