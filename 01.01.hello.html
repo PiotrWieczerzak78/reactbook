@@ -1,28 +1,21 @@
 <!DOCTYPE html>
-<html>    
-    <head>
-        <meta charset="utf-8">
-        <title>Witaj, React</title>
-    </head>
-    <body>
-        <div id="app"></div>
-        <script src="react/react.js"></script>
-        <script src="react/react-dom.js" ></script>
-        <script>
-            ReactDOM.render(
-                React.createElement(
-                    'h1', 
-                    {id:'my-heading'}, 
-                    React.createElement(
-                        'span', 
-                        null, 
-                        'Witaj, ',
-                        React.createElement('em', null, 'wspaniały'),
-                    ),
-                    ' świecie!'
-                ),
-                document.getElementById('app')
-            );
-        </script>
-    </body>
+<html>
+  <head>
+    <title>Witaj, React</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" type="text/css" href="00.normal.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- tutaj będzie renderowana moja aplikacja -->
+    </div>
+    <script src="react/react.js"></script>
+    <script src="react/react-dom.js"></script>
+    <script>
+      ReactDOM.render(
+        React.createElement('h1', null, 'Witaj, świecie!'),
+        document.getElementById('app'),
+      );
+    </script>
+  </body>
 </html>

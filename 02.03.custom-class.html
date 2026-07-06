@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html>    
-    <head>
-        <meta charset="utf-8">
-        <title>Pierwsza klasa</title>
-    </head>
-    <body>
-        <div id="app"></div>
-        <script src="react/react.js"></script>
-        <script src="react/react-dom.js" ></script>
-        <script>
-            class MyComponent extends React.Component {
-                render() {
-                    return (
-                        React.createElement('span', null, 'Jestem zupełnie niestandardowy CLASS 3')
-                    );
-                }
-            };
-            ReactDOM.render(
-                React.createElement(MyComponent),
-                document.getElementById('app')  
-            );
-        </script>
-    </body>
+<html>
+  <head>
+    <title>Niestandardowy komponent Reacta</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" type="text/css" href="00.normal.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- tutaj będzie renderowana moja aplikacja -->
+    </div>
+    <script src="react/react.js"></script>
+    <script src="react/react-dom.js"></script>
+    <script>
+      class MyComponent extends React.Component {
+        render() {
+          return React.createElement('span', null, 'Jestem zupełnie niestandardowy');
+        }
+      }
+      ReactDOM.render(
+        React.createElement(MyComponent),
+        document.getElementById('app'),
+      );
+    </script>
+  </body>
 </html>
